@@ -1,0 +1,30 @@
+2024-03-10 08:00:12,000 - ERROR - app.auth - Connection timeout after 9s
+2024-03-10 08:00:16,000 - INFO - app.db - User 95 logged in
+2024-03-10 08:01:21,000 - ERROR - app.main - Connection timeout after 28s
+2024-03-10 08:01:47,000 - ERROR - app.cache - Connection timeout after 8s
+2024-03-10 08:02:57,000 - WARNING - app.db - Retry attempt 1 of 3
+2024-03-10 08:04:13,000 - INFO - app.main - User 95 logged in
+2024-03-10 08:05:43,000 - WARNING - app.net - Low memory warning: 112MB free
+2024-03-10 08:06:03,000 - INFO - app.net - Request handled: GET /api/users
+2024-03-10 08:06:15,000 - INFO - app.main - Scheduled job started
+2024-03-10 08:07:00,000 - ERROR - app.net - Connection timeout after 9s
+2024-03-10 08:07:59,000 - WARNING - app.main - Retry attempt 1 of 3
+2024-03-10 08:08:10,000 - WARNING - app.net - Low memory warning: 112MB free
+2024-03-10 08:09:24,000 - INFO - app.cache - Request handled: GET /api/users
+2024-03-10 08:09:30,000 - ERROR - app.db - Failed to parse JSON payload
+2024-03-10 08:09:41,000 - INFO - app.main - Application started
+2024-03-10 08:10:17,000 - WARNING - app.cache - Low memory warning: 112MB free
+2024-03-10 08:10:38,000 - INFO - app.net - User 95 logged in
+2024-03-10 08:12:04,000 - INFO - app.cache - Response sent 200 OK
+2024-03-10 08:13:27,000 - DEBUG - app.api - Thread pool size: 1
+2024-03-10 08:13:49,000 - WARNING - app.cache - Deprecated API endpoint called
+2024-03-10 08:14:10,000 - WARNING - app.auth - Low memory warning: 112MB free
+2024-03-10 08:15:32,000 - ERROR - app.api - Database query failed: duplicate key
+2024-03-10 08:17:00,000 - INFO - app.main - User 95 logged in
+2024-03-10 08:17:05,000 - INFO - app.auth - Scheduled job started
+2024-03-10 08:17:14,000 - INFO - app.api - Response sent 200 OK
+2024-03-10 08:17:55,000 - INFO - app.cache - Application started
+2024-03-10 08:18:46,000 - ERROR - app.auth - Database query failed: duplicate key
+2024-03-10 08:19:20,000 - INFO - app.db - Response sent 200 OK
+2024-03-10 08:20:32,000 - WARNING - app.net - Retry attempt 1 of 3
+2024-03-10 08:21:47,000 - WARNING - app.net - Deprecated API endpoint called
